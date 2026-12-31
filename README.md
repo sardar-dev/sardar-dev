@@ -95,8 +95,11 @@ const sardar = {
 
 ```
 ✅ HTML5 / CSS3      Done
+✅ Tailwind CSS      Done
 ✅ JavaScript        Done
+✅ Git & GitHub      Done
 🔥 React.js          Active — useState, useEffect, APIs
+⏳ TypeScript        Next
 ⏳ Next.js           Next
 ⏳ Express.js        Coming
 ⏳ Node.js           Coming
