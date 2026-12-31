@@ -116,7 +116,8 @@ const sardar = {
 ✅ JavaScript        Done
 ✅ Git & GitHub      Done
 🔥 React.js          Active — useState, useEffect, APIs
-⏳ TypeScript        Next
+✅ TypeScript        Done
+✅ Supabase          Done
 ⏳ Next.js           Next
 ⏳ Express.js        Coming
 ⏳ Node.js           Coming
