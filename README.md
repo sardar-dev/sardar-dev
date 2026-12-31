@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,30,40&height=220&section=header&text=Sardar%20Chandio&fontSize=70&fontColor=fff&animation=fadeIn&fontAlignY=40&desc=MERN%20Developer%20%7C%20WordPress%20%7C%20Automation%20%7C%20Pakistan&descSize=20&descAlignY=65" width="100%"/>
+<img src="./header.svg" width="100%" alt="Sardar Chandio — Terminal Hero" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=6C63FF&center=true&vCenter=true&width=720&lines=Building+web+apps+with+React+%26+Node.js;Telegram+Bot+%26+Automation+Builder;Founder+of+DigiVerse;Always+Learning%2C+Always+Building" alt="Typing SVG" />
 
