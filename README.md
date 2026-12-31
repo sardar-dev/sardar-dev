@@ -59,6 +59,7 @@ const sardar = {
 | 🔢 **Word Counter** | Counts words and characters in real time as you type | React, useState | [Code](https://github.com/sardar-dev/Word-Counter) |
 | 💬 **Quote Generator** | Fetches and displays quotes from an API | React, useState, useEffect, Axios | — |
 | 🧭 **Navbar** | Responsive navigation bar practice project | React, CSS | — |
+| 📿 **Tasbih Counter** | Digital tasbih counter app | React, useState | [Code](https://github.com/sardar-dev/Tasbih-Counter) |
 
 ---
 
