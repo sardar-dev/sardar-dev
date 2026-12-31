@@ -57,8 +57,6 @@ const sardar = {
 |---|---|---|---|
 | ⚡ **Bijli Buddy** | Home energy helper built at CodeStorm Karachi hackathon — load-shedding schedules, bill estimator, Gemini AI bill explainer | React, TypeScript, Supabase, Gemini API | [Live](https://bijli-buddy-three.vercel.app) · [Code](https://github.com/sardar-dev/Bijli-Buddy) |
 | 🔢 **Word Counter** | Counts words and characters in real time as you type | React, useState | [Code](https://github.com/sardar-dev/Word-Counter) |
-| 💬 **Quote Generator** | Fetches and displays quotes from an API | React, useState, useEffect, Axios | — |
-| 🧭 **Navbar** | Responsive navigation bar practice project | React, CSS | — |
 | 📿 **Tasbih Counter** | Digital tasbih counter app | React, useState | [Code](https://github.com/sardar-dev/Tasbih-Counter) |
 
 ---
