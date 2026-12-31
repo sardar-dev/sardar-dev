@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Sardar Chandio — Terminal Hero" />
+<img src="./header-v2.svg" width="100%" alt="Sardar Chandio — Terminal Hero" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=6C63FF&center=true&vCenter=true&width=720&lines=Building+web+apps+with+React+%26+Node.js;Telegram+Bot+%26+Automation+Builder;Founder+of+DigiVerse;Always+Learning%2C+Always+Building" alt="Typing SVG" />
 
