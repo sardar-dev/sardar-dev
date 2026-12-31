@@ -163,7 +163,7 @@ const sardar = {
 
 <br/><br/>
 
-📧 **sardar6g@gmail.com** &nbsp;|&nbsp; 🇵🇰 **Pakistan** &nbsp;|&nbsp; 🟢 **Available for hire**
+📧 **sardar6g@gmail.com** &nbsp;|&nbsp; <img src="https://flagcdn.com/w40/pk.png" width="20" alt="Pakistan flag"/> **Pakistan** &nbsp;|&nbsp; 🟢 **Available for hire**
 
 </div>
 
