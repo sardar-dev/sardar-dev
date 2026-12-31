@@ -65,8 +65,8 @@ const sardar = {
 
 | Hackathon / Project | What it is | Link |
 |---|---|---|
-| 🏅 **MLH CodeStorm Karachi** | MLH hackathon in Karachi — built and presented a real project under hackathon pressure | [MLH](https://www.mlh.com/events/codestorm-karachi) |
-| ⚡ **Bijli Buddy** | Home energy helper built at the MLH CodeStorm Karachi hackathon — load-shedding schedules, bill estimator, Gemini AI bill explainer | [Live](https://bijli-buddy-three.vercel.app) · [Code](https://github.com/sardar-dev/Bijli-Buddy) |
+| ⚡ **Bijli Buddy — CodeStorm Karachi** | Home energy helper built at the CodeStorm Karachi hackathon — load-shedding schedules, bill estimator, Gemini AI bill explainer | [Live](https://bijli-buddy-three.vercel.app) · [Code](https://github.com/sardar-dev/Bijli-Buddy) |
+| 🏅 **Management Hackathon** | Management hackathon — built and presented a project under hackathon pressure | — |
 
 ---
 
