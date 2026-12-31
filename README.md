@@ -46,20 +46,19 @@ const sardar = {
 
 | Project | What it is | Tech | Link |
 |---|---|---|---|
-| ⚡ **Bijli Buddy** | Home energy helper built at CodeStorm Karachi hackathon — load-shedding schedules, bill estimator, Gemini AI bill explainer | React, TypeScript, Supabase, Gemini API | [Live](https://bijli-buddy-three.vercel.app) · [Code](https://github.com/sardar-dev/Bijli-Buddy) |
 | 🌍 **DigiVerse** | Digital products store + Telegram bot shop with automated delivery | WordPress, Telegram Bot API, Automation | [digiverse.top](https://digiverse.top) |
 | 🤖 **Telegram Automation Bots** | Custom bots for orders, rewards, alerts and auto-delivery | Node.js, Telegram Bot API, Cloudflare Workers | — |
-| 💬 **Quote Generator** | React practice project with API integration | React, useState, useEffect, Axios | — |
 
 ---
 
-## 🔢 Word Counter
+## ⚛️ React Projects
 
-A React practice project that counts **words and characters in real time** as you type — built while learning React state management at Saylani SMIT.
-
-- ⚡ Live word & character count
-- ⚛️ Built with React `useState`
-- 🔗 [View Code on GitHub](https://github.com/sardar-dev/Word-Counter)
+| Project | What it is | Tech | Link |
+|---|---|---|---|
+| ⚡ **Bijli Buddy** | Home energy helper built at CodeStorm Karachi hackathon — load-shedding schedules, bill estimator, Gemini AI bill explainer | React, TypeScript, Supabase, Gemini API | [Live](https://bijli-buddy-three.vercel.app) · [Code](https://github.com/sardar-dev/Bijli-Buddy) |
+| 🔢 **Word Counter** | Counts words and characters in real time as you type | React, useState | [Code](https://github.com/sardar-dev/Word-Counter) |
+| 💬 **Quote Generator** | Fetches and displays quotes from an API | React, useState, useEffect, Axios | — |
+| 🧭 **Navbar** | Responsive navigation bar practice project | React, CSS | — |
 
 ---
 
