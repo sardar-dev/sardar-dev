@@ -171,7 +171,7 @@ const sardar = {
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+<img src="./footer.svg" width="100%" alt="Contribution Grid Terminal animated footer"/>
 
 **⭐ Star my repos if you find them useful! ⭐**
 
