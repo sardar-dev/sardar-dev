@@ -48,7 +48,7 @@ const sardar = {
 
 | 🔭 Currently Building | 🌱 Currently Learning | 💬 Ask Me About |
 |:---:|:---:|:---:|
-| DigiVerse + Telegram automation | React → Next.js → TypeScript | WordPress, Bots, Automation |
+| DigiVerse + Telegram automation | React → Next.js → TypeScript | Bots, Automation |
 
 </div>
 
