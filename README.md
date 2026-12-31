@@ -56,8 +56,17 @@ const sardar = {
 | Project | What it is | Tech | Link |
 |---|---|---|---|
 | ⚡ **Bijli Buddy** | Home energy helper built at CodeStorm Karachi hackathon — load-shedding schedules, bill estimator, Gemini AI bill explainer | React, TypeScript, Supabase, Gemini API | [Live](https://bijli-buddy-three.vercel.app) · [Code](https://github.com/sardar-dev/Bijli-Buddy) |
-| 🔢 **Word Counter** | Counts words and characters in real time as you type | React, useState | [Code](https://github.com/sardar-dev/Word-Counter) |
-| 📿 **Tasbih Counter** | Digital tasbih counter app | React, useState | [Code](https://github.com/sardar-dev/Tasbih-Counter) |
+| 🔢 **Word Counter** | Counts words and characters in real time as you type | React, useState | [Live](https://word-counter-sardar.surge.sh/) · [Code](https://github.com/sardar-dev/Word-Counter) |
+| 📿 **Tasbih Counter** | Digital tasbih counter app | React, useState | [Live](https://tasbih-counter.surge.sh/) · [Code](https://github.com/sardar-dev/Tasbih-Counter) |
+
+---
+
+## 🏆 Hackathons
+
+| Hackathon / Project | What it is | Link |
+|---|---|---|
+| 🏅 **MLH CodeStorm Karachi** | MLH hackathon in Karachi — built and presented a real project under hackathon pressure | [MLH](https://www.mlh.com/events/codestorm-karachi) |
+| ⚡ **Bijli Buddy** | Home energy helper built at the MLH CodeStorm Karachi hackathon — load-shedding schedules, bill estimator, Gemini AI bill explainer | [Live](https://bijli-buddy-three.vercel.app) · [Code](https://github.com/sardar-dev/Bijli-Buddy) |
 
 ---
 
