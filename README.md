@@ -53,6 +53,16 @@ const sardar = {
 
 ---
 
+## 🔢 Word Counter
+
+A React practice project that counts **words and characters in real time** as you type — built while learning React state management at Saylani SMIT.
+
+- ⚡ Live word & character count
+- ⚛️ Built with React `useState`
+- 🔗 [View Code on GitHub](https://github.com/sardar-dev/Word-Counter)
+
+---
+
 ## 🚀 Tech Stack
 
 <div align="center">
