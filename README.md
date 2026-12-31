@@ -14,6 +14,10 @@
 <img src="https://komarev.com/ghpvc/?username=sardar-dev&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" />
 <img src="https://img.shields.io/github/followers/sardar-dev?style=for-the-badge&color=6C63FF&label=FOLLOWERS" />
 
+<br/><br/>
+
+**[👋 About](#-about-me)** &nbsp;·&nbsp; **[🔥 Projects](#-featured-projects)** &nbsp;·&nbsp; **[⚛️ React](#️-react-projects)** &nbsp;·&nbsp; **[🏆 Hackathons](#-hackathons)** &nbsp;·&nbsp; **[🌐 Connect](#-connect-with-me)**
+
 </div>
 
 ---
@@ -39,6 +43,14 @@ const sardar = {
   contact: "sardar6g@gmail.com",
 };
 ```
+
+<div align="center">
+
+| 🔭 Currently Building | 🌱 Currently Learning | 💬 Ask Me About |
+|:---:|:---:|:---:|
+| DigiVerse + Telegram automation | React → Next.js → TypeScript | WordPress, Bots, Automation |
+
+</div>
 
 ---
 
@@ -73,6 +85,10 @@ const sardar = {
 ## 🚀 Tech Stack
 
 <div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,js,ts,nodejs,express,mongodb,wordpress,tailwind,git,github,vscode,vercel,linux&perline=13" alt="Tech stack icons" />
+
+<br/><br/>
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
